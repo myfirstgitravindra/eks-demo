@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: eks-demo
-          image: 603401240749.dkr.ecr.us-east-1.amazonaws.com/eks-demo:v1
+          image: 603401240749.dkr.ecr.us-east-1.amazonaws.com/eks-demo:v2
           imagePullPolicy: Always
           ports:
             - containerPort: 8000
